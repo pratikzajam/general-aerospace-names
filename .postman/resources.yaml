@@ -1,10 +1,11 @@
 cloudResources:
   collections:
-    ../postman/collections/Inventory & Order Management System API: 29358204-f5d4c154-b263-42a0-ba32-8ac5a0e86682
+    ../postman/collections/Inventory & Order Management System API: 29358204-0be68c79-ccf2-48e7-ba51-de1fbb7d31f9
   environments:
-    ../postman/environments/Local.environment.yaml: 29358204-1c91e7a0-555b-4e19-a84b-8a59085daf2f
-    ../postman/environments/Production (Vercel).environment.yaml: 29358204-9b71d0df-425c-4552-ad9e-28b347554c88
+    ../postman/environments/Local.environment.yaml: 29358204-d68666cf-552c-4e70-83ae-c011ee0bcaa2
+    ../postman/environments/Production (Vercel).environment.yaml: 29358204-e7e7d30f-4569-42bb-abc3-3bc5255f90b3
   globals:
-    ../postman/globals/workspace.globals.yaml: c856fee1-baf7-4377-8d40-b5a50a71a426
+    ../postman/globals/workspace.globals.yaml: 51633bb2-fc07-42f0-880f-32967b94abdc
 workspace:
-  id: d5e05fda-b1c9-4569-899b-3261aec83744
+  id: 5bf95fda-88dd-438a-bd8e-91841d8c29be
+  name: Inventory & Order Management System

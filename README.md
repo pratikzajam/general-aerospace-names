@@ -78,7 +78,11 @@ npm test
 
 ## API Testing
 
-Import `postman_collection.json` into Postman, run **Auth → Login (Admin)** (which auto-saves the JWT token to `{{token}}`), and test all endpoints including **Create Order (Module 4 Rollback Scenario)**.
+Import `postman_collection.json` into Postman, or open the public Postman links directly:
+- **Public Postman Workspace:** https://go.postman.co/workspace/Inventory-%26-Order-Management-Sy~5bf95fda-88dd-438a-bd8e-91841d8c29be/overview
+- **Public Postman API Docs:** https://documenter.getpostman.com/view/29358204/2sBYPy2rKH
+
+Run **Auth → Login (Admin)** (which auto-saves the JWT token to `{{token}}`), and test all endpoints including **Create Order (Module 4 Rollback Scenario)**.
 
 ---
 
