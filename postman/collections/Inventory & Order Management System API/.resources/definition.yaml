@@ -1,7 +1,0 @@
-$kind: collection
-description: Postman collection covering Auth, Products, Orders (including Module 4 Transaction Failure), Dashboard, and Notifications.
-variables:
-  baseUrl: https://general-aerospace-backend.vercel.app/api
-  token: ""
-  productId: "1"
-  orderId: "1"
