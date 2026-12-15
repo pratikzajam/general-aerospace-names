@@ -4,8 +4,6 @@ method: GET
 headers:
   Authorization: Bearer {{token}}
 queryParams:
-  - key: page
-    value: '1'
-  - key: limit
-    value: '10'
+  page: "1"
+  limit: "10"
 order: 3000

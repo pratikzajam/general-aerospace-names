@@ -4,6 +4,7 @@ cloudResources:
   environments:
     ../postman/environments/Local.environment.yaml: 29358204-1c91e7a0-555b-4e19-a84b-8a59085daf2f
     ../postman/environments/Production (Vercel).environment.yaml: 29358204-9b71d0df-425c-4552-ad9e-28b347554c88
+  globals:
+    ../postman/globals/workspace.globals.yaml: c856fee1-baf7-4377-8d40-b5a50a71a426
 workspace:
   id: d5e05fda-b1c9-4569-899b-3261aec83744
-  name: Inventory & Order Management System

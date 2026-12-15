@@ -6,7 +6,7 @@
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "variable": [
-    { "key": "baseUrl", "value": "http://localhost:5000/api" },
+    { "key": "baseUrl", "value": "https://general-aerospace-backend.vercel.app/api" },
     { "key": "token", "value": "" },
     { "key": "productId", "value": "1" },
     { "key": "orderId", "value": "1" }
