@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{baseUrl}}/products"
+method: POST
+headers:
+  Authorization: Bearer {{token}}
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "sku": "AERO-9001",
+      "name": "Torque Wrench Digital",
+      "description": "Calibrated digital torque wrench",
+      "category": "Equipment",
+      "price": 249.5,
+      "stockQuantity": 12,
+      "lowStockThreshold": 5
+    }
+order: 2000

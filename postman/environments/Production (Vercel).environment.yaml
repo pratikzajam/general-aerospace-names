@@ -1,0 +1,5 @@
+name: Production (Vercel)
+values:
+  - key: baseUrl
+    value: https://general-aerospace-backend.vercel.app/api
+    enabled: true

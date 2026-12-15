@@ -1,0 +1,8 @@
+$kind: collection
+id: a7c2c401-6f3d-4c8b-a1a2-99c4e1200001
+description: Postman collection covering Auth, Products, Orders (including Module 4 Transaction Failure), Dashboard, and Notifications.
+variables:
+  baseUrl: http://localhost:5000/api
+  token: ""
+  productId: "1"
+  orderId: "1"

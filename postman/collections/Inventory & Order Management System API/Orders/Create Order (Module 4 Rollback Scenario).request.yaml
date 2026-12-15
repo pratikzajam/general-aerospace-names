@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{baseUrl}}/orders"
+method: POST
+headers:
+  Authorization: Bearer {{token}}
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "customerName": "Rollback Verification",
+      "items": [
+        { "productId": 1, "quantity": 5 },
+        { "productId": 3, "quantity": 3 },
+        { "productId": 2, "quantity": 10 }
+      ]
+    }
+order: 2000

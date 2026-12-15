@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{baseUrl}}/orders/{{orderId}}/cancel"
+method: PATCH
+headers:
+  Authorization: Bearer {{token}}
+order: 6000
